@@ -18,4 +18,6 @@ void main() {
   print("Subtotal: Rs.$subtotal");
   print("GST (18%): Rs.$gstAmount");
   print("Final Bill: Rs.$finalBill");
+
+  //num is datatype which can take either double or int based on user input
 }
